@@ -25,7 +25,7 @@ async function useFixture(projectName: string, opts: readonly string[]) {
   const projectPath = join(FIXTURE_PATH, projectName);
   const cliPath = resolve(join(projectPath, 'src/cli.js'));
 
-  await execa('yarn', ['install'], {
+  await execa('pnpm', ['install'], {
     cwd: projectPath,
   });
 
